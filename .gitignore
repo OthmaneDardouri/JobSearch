@@ -1,0 +1,27 @@
+# Allow-list: ignore everything, then include only what the cloud sweep needs.
+# Certificates, reference letters, photos, old applications and Word CVs stay local.
+/*
+!/.gitignore
+!/cloud/
+!/CvCompeteLatex.tex
+!/LINKEDIN_SWEEP_INSTRUCTIONS.md
+!/SWEEP_HANDOFF_PROMPT.md
+!/SWEEP_RUN_STATE.md
+!/sweep_toolkit/
+!/pm/
+!/Applications_24hSweep/
+
+# only the current run's output, not the 950 MB of past batches
+/Applications_24hSweep/*
+!/Applications_24hSweep/2026-12-06/
+
+# backups and LaTeX build junk
+*.bak*
+*.tmp
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+__pycache__/

@@ -1,0 +1,13 @@
+- [Education status](user_education_status.md) — Othmane's Master's is FINISHED, not in progress; correct all CVs/letters accordingly
+- [CV tailoring rules](feedback_cv_tailoring_rules.md) — never lie/invent, no em dashes, 4 projects, 5-paragraph letters with a value-to-company paragraph, gaps as "not applied professionally"
+- [Citizenship](user_citizenship.md) — EU citizen (Italian); EU/EEA/EFTA/NATO clauses do not exclude him
+- [Job search channels](feedback_job_search_channels.md) — non-LinkedIn search: AcademicTransfer API method, ATS APIs that work, boards that 403; never call a thin pass thorough
+- [LinkedIn sweep mechanics](reference_linkedin_sweep_mechanics.md) — rate limits, remote filtering, open filter defects, getting big payloads out of the browser, LaTeX escaping
+- [CV master v2](feedback_cv_master_v2.md) — from 2026-09-11 draft CVs from updated CvCompeteLatex.tex: role line, Summary section, spelled-out acronyms
+- [Sweep toolkit location](project_sweep_toolkit_location.md) — LINKEDIN_SWEEP_INSTRUCTIONS.md + sweep_toolkit/ in the project root drive the sweep; seen_job_ids.json and applied_job_ids.json are the dedupe files
+- [PhD track in scope](project_phd_track_in_scope.md) — doctoral positions are wanted, not a fallback; sweeps run 8 dedicated PhD keyword queries; part-time PhD contracts are not internships
+- [French](user_french.md) — took French lessons in Brussels, committed to learning; never state a level
+- [Build stretch roles](feedback_build_stretch_roles.md) — tool gaps (ROS/CUDA/TensorRT, C++) are not rejections; state gaps; reject only hard blockers
+- [High-likelihood only](feedback_high_likelihood_only.md) — BE/NL/CH(top)/DE; AI/ML + .NET/backend roles; up to 2 years OK (2026-12-06); no stretches/PhDs/internships
+- [Coesia job](user_coesia_job.md) — current job since Oct 2026, Software Engineer AI Solutions in Bologna; .NET/K8s stack; CV numbers are real
+- [Always checkpoint](feedback_always_checkpoint.md) — runs must survive PC shutdown; update SWEEP_RUN_STATE.md every step; deliver in batches

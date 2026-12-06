@@ -1,0 +1,111 @@
+# -*- coding: utf-8 -*-
+# 24h sweep 2026-10-15, first 300 descriptions.
+REFS_EN = (r"My referees are Prof. Michele Lombardi (University of Bologna), who supervised my Master's thesis, "
+           r"and Prof. Michele Boreale (University of Florence), who supervised my Bachelor's project on Neural ODEs.")
+END_EN = r"I completed my MSc in Artificial Intelligence at the University of Bologna in July 2026, 110/110 with honours. "
+END_IT = r"Ho conseguito a luglio 2026 la Laurea Magistrale in Artificial Intelligence all'Università di Bologna con 110/110 e lode. "
+CH_EU = r"As an Italian and therefore EU citizen I can work in Switzerland under the free movement agreement"
+ROLES = [
+{
+ 'folder': '01_ETHZurich_PhDHumanoidRobotics3DPerception_Zurich_CH',
+ 'co_slug': 'ETHZurich', 'role_slug': 'PhDHumanoidRobotics3DPerception', 'lang': 'en',
+ 'jd_id': '4479783943',
+ 'roleline': 'Doctoral Researcher - 3D Perception and Embodied AI',
+ 'toyota': ['features', 'cv', 'gnn', 'spotweld'],
+ 'esa': ['research', 'metrics', 'lead', 'comm'],
+ 'projects': ['vlqa', 'edge', 'galileo', 'hpc_llm'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Doctoral Researcher position in Humanoid Robotics, 3D Perception and Embodied AI in Prof. Markus Bambach's Advanced Manufacturing Lab at ETH Zurich. Building RGB-D perception, sim-to-real transfer and language-guided manipulation for humanoids in real manufacturing is the research I would like to pursue for my doctorate.",
+  r"At Toyota Motor Europe I worked on 3D car mesh geometry: I engineered rotation-invariant per-node features using coordinate frames and geometric transforms, evaluated graph neural networks for predicting structural values on the mesh, and built a computer vision pipeline on car components. I built a vision-language system with CLIP and BLIP-2 for natural-language querying of industrial images (89 percent top-1 cross-modal retrieval), and optimised a compact vision model for edge deployment with ONNX and quantization. My MSc thesis at the European Space Agency reached a mean per-satellite F1 of 0.94 on telemetry from 31 Galileo satellites, with careful quantitative evaluation.",
+  r"I would bring to the project experience with 3D geometric data, vision-language models relevant to language-guided actions, and a habit of building quantitative benchmarks before trusting a method.",
+  r"I have not worked with physical robots, ROS, robotics simulators such as Isaac Sim or MuJoCo, or reinforcement learning, and my C++ comes from university. I have no peer-reviewed publications yet, and I do not speak Korean or German.",
+  END_EN + REFS_EN + r" " + CH_EU + r". Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': '02_Pinterest_UniversityGradMLEngineer2027_Zurich_CH',
+ 'co_slug': 'Pinterest', 'role_slug': 'UniversityGradMLEngineer2027', 'lang': 'en',
+ 'jd_id': '4479570451',
+ 'roleline': 'Machine Learning Engineer',
+ 'toyota': ['gnn', 'features', 'cv', 'spotweld'],
+ 'esa': ['rag', 'metrics', 'research', 'comm'],
+ 'projects': ['transformer_music', 'vlqa', 'langgraph', 'galileo'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the University Grad Machine Learning Engineer 2027 position at Pinterest in Zurich. Building ranking and recommendation models that help Pinners discover relevant content, and improving them through careful evaluation, is the applied ML work I want to do.",
+  r"I designed and trained a Transformer on large playlist sequence data to predict song ordering, beating LSTM and GRU baselines by 18 percent in BLEU. I built a vision-language retrieval system with CLIP and BLIP-2 that reached 89 percent top-1 cross-modal retrieval accuracy using embeddings, and at Toyota Motor Europe I evaluated graph neural network architectures on mesh data. At the European Space Agency I built retrieval-augmented generation workflows and anomaly detection that raised precision from 94.3 to 98.1 percent. I work in Python and PyTorch daily.",
+  r"I can contribute to the evaluation and iteration loop of the notification and engagement-prediction models early, with clean offline metrics and error analysis, so each change is judged on whether it really improves relevance.",
+  r"I have not applied Hadoop, Spark or real-time stream processing professionally, and I have not built a production recommender system.",
+  END_EN + CH_EU + r", and I can relocate to Zurich. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': '03_SunflowerLabs_RoboticsDiagnosticsEngineer_Zurich_CH',
+ 'co_slug': 'SunflowerLabsDiag', 'role_slug': 'RoboticsDiagnosticsEngineer', 'lang': 'en',
+ 'jd_id': '4477053558',
+ 'roleline': 'Robotics Diagnostics Engineer',
+ 'toyota': ['cv', 'features', 'spotweld', 'gnn'],
+ 'esa': ['metrics', 'lead', 'research', 'comm'],
+ 'projects': ['galileo', 'anomaly', 'edge', 'langgraph'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Robotics Diagnostics Engineer position at Sunflower Labs in Zurich. Getting to the bottom of unexpected behaviour in an autonomous drone-in-a-box system, from logs and code to bench experiments, is the kind of investigative engineering I enjoy.",
+  r"At the European Space Agency I worked on operational spacecraft telemetry, where root-cause analysis was the core of the job: I raised anomaly detection precision from 94.3 to 98.1 percent, cut false alarms by 22 percent, and defined the requirements for fault classification and root cause analysis modules in a Prognostics and Health Management system. My MSc thesis analysed five years of telemetry from 31 Galileo satellites and surfaced anomalies that ESTEC engineers later confirmed. I built an anomaly detection pipeline with monitoring and drift detection, and optimised a vision model for edge deployment.",
+  r"I can turn field reports into reproducible investigations, and build simple tooling over your logs that flags recurring failure patterns, so engineering gets clear evidence and next steps faster.",
+  r"I have not worked with drones or embedded software professionally. I do not speak German.",
+  END_EN + CH_EU + r", and I am available on site in Zurich. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': '04_NTTDATA_DataAIConsultantNewGraduate_Milan_IT',
+ 'co_slug': 'NTTDATA', 'role_slug': 'DataAIConsultantNewGraduate', 'lang': 'it',
+ 'jd_id': '4479728542',
+ 'roleline': 'Data & AI Consultant',
+ 'toyota': ['features', 'gnn', 'cv', 'spotweld'],
+ 'esa': ['rag', 'metrics', 'research', 'comm'],
+ 'projects': ['galileo', 'langgraph', 'anomaly', 'hpc_llm'],
+ 'salutation': IT_HI, 'signoff': IT_BYE,
+ 'letter': [
+  r"Mi candido per la posizione di Data \& AI Consultant - New Graduate in NTT DATA a Milano. Iniziare la carriera in un team di consulenza Data \& Artificial Intelligence, su progetti che vanno dalla modellazione statistica all'AI generativa, è il contesto in cui vorrei crescere.",
+  r"Per la tesi magistrale all'Agenzia Spaziale Europea ho realizzato un autoencoder semi-supervisionato sulla telemetria di 31 satelliti Galileo, raggiungendo un F1 medio per satellite di 0,94 e individuando anomalie poi confermate dagli ingegneri ESTEC. In ESA ho sviluppato workflow RAG e modelli di anomaly detection che hanno ridotto del 70 percento i tempi di reporting e portato la precision dal 94,3 al 98,1 percento. Ho costruito un assistente agentico con LangGraph e lavoro ogni giorno con Python, SQL e PyTorch.",
+  r"Posso portare nei progetti dei clienti una solida base matematica e statistica e un'esperienza concreta con LLM e agenti, con attenzione alla valutazione dei risultati e alla comunicazione chiara verso interlocutori non tecnici.",
+  r"Non ho esperienza in consulenza e non ho applicato professionalmente piattaforme cloud come AWS o GCP.",
+  END_IT + r"Sono cittadino italiano e disponibile per Milano; la posizione è aperta anche a Roma, Bari e Napoli. Grazie per l'attenzione.",
+ ],
+},
+{
+ 'folder': '05_Dacomat_DataEngineer_Rome_IT',
+ 'co_slug': 'Dacomat', 'role_slug': 'DataEngineer', 'lang': 'it',
+ 'jd_id': '4479797384',
+ 'roleline': 'Data Engineer',
+ 'toyota': ['features', 'spotweld', 'cv', 'gnn'],
+ 'esa': ['rag', 'metrics', 'research', 'comm'],
+ 'projects': ['retail', 'gptneo', 'anomaly', 'galileo'],
+ 'salutation': IT_HI, 'signoff': IT_BYE,
+ 'letter': [
+  r"Mi candido per la posizione di Data Engineer (Junior/Mid-Level) presso il vostro cliente a Roma. Sviluppare pipeline dati su Azure in un team internazionale, a stretto contatto con Data Science e Machine Learning, unisce le due parti del lavoro che conosco meglio.",
+  r"Ho realizzato una pipeline dati end-to-end con estrazione, pulizia, trasformazione, validazione e caricamento, aggregazioni SQL e containerizzazione con Docker, e una pipeline Python su oltre 250.000 record con controlli di validazione. All'Agenzia Spaziale Europea ho lavorato su cinque anni di telemetria di 31 satelliti Galileo e su sistemi che hanno ridotto del 70 percento i tempi di reporting; ho usato Azure OpenAI.",
+  r"Posso contribuire da subito al monitoraggio della qualità del dato e al collegamento con i team di Machine Learning, perché so di quali dati affidabili ha bisogno un modello.",
+  r"Non ho applicato professionalmente Azure Databricks né architetture Data Lake e Data Warehouse in produzione.",
+  END_IT + r"Sono cittadino italiano, parlo inglese a livello C1 e sono disponibile a Roma almeno due giorni a settimana. Grazie per l'attenzione.",
+ ],
+},
+{
+ 'folder': '06_DoehlerGroup_JuniorProjectEngineerDigitalManufacturing_Darmstadt_DE',
+ 'co_slug': 'DoehlerGroup', 'role_slug': 'JuniorProjectEngineerDigitalManufacturing', 'lang': 'en',
+ 'jd_id': '4477040379',
+ 'roleline': 'Junior Project Engineer - Digital Manufacturing',
+ 'toyota': ['spotweld', 'cv', 'features', 'gnn'],
+ 'esa': ['research', 'metrics', 'comm', 'rag'],
+ 'projects': ['anomaly', 'edge', 'retail', 'prod_ai'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Junior Project Engineer, Digital Manufacturing position at Döhler in Darmstadt. Bringing digital and AI solutions onto the shop floor in a global ingredients producer is where I want to apply my industrial AI experience.",
+  r"At Toyota Motor Europe I automated the creation of spotwelds in CAD/FEA models and built a computer vision pipeline on car components, working close to engineering and production processes. I built an industrial visual anomaly detection pipeline from preprocessing to deployment with monitoring and drift detection, and a compact defect detection model optimised for edge hardware. I also built a multi-step AI workflow for internal automation, served through APIs with FastAPI and Docker. I know Darmstadt from my time at ESA/ESOC.",
+  r"I can take on well-defined digitalisation work packages early, for example data collection from production systems, quality inspection or automation of manual reporting, and see them through to the shop floor.",
+  r"I have not worked with IIoT platforms, manufacturing IT systems or food and beverage production professionally. I do not speak German.",
+  END_EN + r"As an Italian and therefore EU citizen I can work in Germany without a permit, and I am available in Darmstadt. Thank you for your consideration.",
+ ],
+},
+]

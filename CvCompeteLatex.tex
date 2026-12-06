@@ -1,0 +1,275 @@
+%-------------------------
+% Resume in Latex
+% Author : Othmane Dardouri
+%------------------------
+
+\documentclass[a4paper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{microtype}
+\input{glyphtounicode}
+
+% ATS: disable fi/fl/ff ligatures so words like "classification" or
+% "efficient" extract as plain text in every parser
+\DisableLigatures[f]{encoding = *, family = *}
+
+% ATS: PDF metadata (some parsers and recruiters' file lists read it)
+\hypersetup{
+  pdftitle={Othmane Dardouri - AI / Machine Learning Engineer - CV},
+  pdfauthor={Othmane Dardouri},
+  pdfsubject={Curriculum Vitae},
+  pdfkeywords={Machine Learning Engineer, AI Engineer, Software Engineer, .NET, Kubernetes, Deep Learning, Anomaly Detection, Time Series, RAG, LLM, Computer Vision, PyTorch, Python}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Othmane Dardouri} \\ \vspace{2pt}
+    \large AI / Machine Learning Engineer \\ \vspace{2pt}
+    \small +39 327 398 8788 $|$
+    \href{mailto:othmane.dardouri2@gmail.com}{\underline{othmane.dardouri2@gmail.com}} \\
+    \href{https://www.linkedin.com/in/dardouriotto}{\underline{linkedin.com/in/dardouriotto}} $|$
+    \href{https://www.github.com/OthmaneDardouri}{\underline{github.com/OthmaneDardouri}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    AI / Machine Learning Engineer with industry experience at the European Space Agency (ESA) and Toyota Motor Europe, spanning time-series anomaly detection, prognostics and health management (PHM), retrieval-augmented generation (RAG), computer vision, and graph neural networks. Master's degree in Artificial Intelligence (110/110 with honours) from the University of Bologna, with a strong foundation in the mathematics and statistics behind machine learning.
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {Coesia}{Bologna, Italy}
+    {Software Engineer -- AI Solutions}{Oct 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Built \textbf{ML anomaly detection on real-time machine telemetry} for \textbf{predictive maintenance}, detecting \textbf{40\%} of unplanned stops in advance.}
+      \resumeItem{Shipped end-to-end maintenance-planning features in \textbf{C\# / .NET 10}, \textbf{EF Core} and \textbf{Angular}, cutting plan preparation time by \textbf{50\%}.}
+      \resumeItem{Developed \textbf{event-driven microservices} (\textbf{RabbitMQ}, \textbf{PostgreSQL}) deployed via \textbf{GitHub Actions} and \textbf{Helm} on \textbf{Kubernetes (AWS EKS)}.}
+      \resumeItem{Delivered features with an \textbf{agentic AI workflow} (Claude Code, MCP) and improved the team's \textbf{AI coding framework}, reaching \textbf{30+} backlog items per sprint.}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {Toyota Motor Europe}{Brussels, Belgium}
+    {AI Engineer}{Oct 2025 -- Apr 2026}
+    \resumeItemListStart
+      \resumeItem{Automated the creation of spotwelds in both \textbf{3D} and \textbf{2D} \textbf{CAD/FEA} (finite element analysis) models, including converting existing 2D spotweld definitions into 3D, streamlining structural simulation preparation.}
+      \resumeItem{Built a \textbf{computer vision} pipeline to detect strain-relevant corners and edges on a car B-pillar component, using \textbf{multi-scale dihedral-angle-based corner detection} with node correction.}
+      \resumeItem{Researched and evaluated candidate \textbf{graph neural network (GNN)} architectures to identify the most suitable approach for predicting structural values directly on car mesh geometry.}
+      \resumeItem{Engineered \textbf{rotation-invariant} per-node geometric features (dihedral angle, neighboring triangle area) for the selected approach; results were constrained by a small sample of cars relative to mesh size and complexity.}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {European Space Agency (ESA/ESOC)}{Darmstadt, Germany}
+    {AI Engineer}{Feb 2025 -- Jul 2025}
+    \resumeItemListStart
+      \resumeItem{Conducted applied research on AI systems for operational spacecraft telemetry (time series) and knowledge extraction, combining machine learning (ML), natural language processing (NLP), and structured data processing in real-world settings.}
+      \resumeItem{Designed and evaluated AI prototypes and live systems, including retrieval-augmented generation (RAG) workflows and anomaly detection, reducing reporting time by \textbf{70\%}.}
+      \resumeItem{Led a team of interns on a Prognostics and Health Management (PHM) system, defining \textbf{guidelines, constraints, and requirements} for complementary modules beyond anomaly detection, including \textbf{remaining useful life (RUL) estimation}, \textbf{fault classification}, and \textbf{root cause analysis}, which interns subsequently implemented.}
+      \resumeItem{Derived rigorous insights from joint projects with technical stakeholders, improving precision from \textbf{94.3\% to 98.1\%} and reducing false alarms by \textbf{22\%}.}
+      \resumeItem{Communicated results through presentations, technical documentation, and regular collaboration with interdisciplinary teams.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {University of Bologna}{Bologna, Italy}
+    {Master of Engineering in Artificial Intelligence}{Oct 2023 -- Jul 2026}
+    \resumeItemListStart
+      \resumeItem{Final grade: 110/110 with honours; GPA: 4.0/4.0. First-place merit-based scholarship among 200+ students; thesis abroad scholarship selected among 500+ students.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {University of Florence}{Florence, Italy}
+    {Bachelor of Science in Computer Science}{Oct 2020 -- Oct 2023}
+    \resumeItemListStart
+      \resumeItem{Final grade: 110/110 with honours; GPA: 4.0/4.0.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{LLM Reasoning and Planning on HPC Leonardo @ Cineca} $|$ \emph{Python, PyTorch, LLaMA, Linux}}{}
+\resumeItemListStart
+\resumeItem{Investigated multi-step reasoning and planning behavior of large language models (LLMs) on the Leonardo supercomputer at Cineca, using high-performance computing (HPC) resources.}
+\resumeItem{Designed and compared modular reasoning setups with memory, chain-of-thought prompting, and tool-use patterns to improve step-by-step consistency, goal tracking, and recovery from failures.}
+\resumeItem{Integrated external tools and simulated environments to evaluate how well the models handled structured tasks, constraints, and changing inputs.}
+\resumeItem{Automated experiment orchestration and log collection on distributed GPU infrastructure, and applied prompt tuning, quantization, and model routing to reduce inference cost.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{AI-Powered Product Recognition System Using Computer Vision} $|$ \emph{Python, OpenCV, CNNs}}{}
+\resumeItemListStart
+\resumeItem{Developed a product recognition pipeline by comparing traditional feature-based methods such as SIFT with convolutional neural network (CNN) approaches.}
+\resumeItem{Evaluated the impact of deep learning on accuracy, robustness, and scalability for product classification under realistic visual variation.}
+\resumeItem{Analyzed the performance gains of learned features over handcrafted descriptors in a computer vision workflow.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Scientific Title Generation with GPT-Neo} $|$ \emph{Python, SQL, Data Engineering}}{}
+\resumeItemListStart
+\resumeItem{Built a Python pipeline for 250k+ scientific metadata entries, including cleaning, normalization, and evaluation-set construction.}
+\resumeItem{Designed reproducible preprocessing and validation workflows to support reliable downstream model training and analysis.}
+\resumeItem{Deployed inference through a FastAPI microservice with structured logging and validation checks.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Agentic Research Assistant with LangGraph} $|$ \emph{Python, FastAPI, Docker}}{}
+\resumeItemListStart
+\resumeItem{Designed a multi-step workflow with tool use, retries, and memory across turns to support more reliable task execution.}
+\resumeItem{Built structured retrieval and classification flows over mixed data sources to turn messy inputs into usable outputs.}
+\resumeItem{Added tracing, latency tracking, and quality monitoring to support debugging and iteration in production-like settings.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Transformer-Based Music Recommendation} $|$ \emph{Python, TensorFlow, Transformer}}{}
+\resumeItemListStart
+\resumeItem{Designed and trained a Transformer model on large playlist sequence data to predict temporal song ordering.}
+\resumeItem{Outperformed LSTM and GRU baselines with BLEU = 0.76 (+18\%), showing better handling of long-range dependencies.}
+\resumeItem{Ran ablation studies on attention mechanisms, positional encodings, and sequence window sizes to identify the most useful design choices.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Industrial-Scale Visual Anomaly Detection} $|$ \emph{Python, PyTorch, Computer Vision}}{}
+\resumeItemListStart
+\resumeItem{Engineered an end-to-end ML pipeline from preprocessing and model training through evaluation and deployment.}
+\resumeItem{Compared FastFlow and PatchCore to achieve AUROC $>$ 97\%, analyzing accuracy, inference speed, and false-positive trade-offs.}
+\resumeItem{Built monitoring and drift detection layers to support reliable model behavior after deployment.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Vision-Language QA System for Industrial Inspection} $|$ \emph{CLIP, BLIP-2, FastAPI, Docker}}{}
+\resumeItemListStart
+\resumeItem{Developed a vision-language pipeline enabling natural language querying over industrial images using CLIP and BLIP-2.}
+\resumeItem{Implemented cross-modal retrieval to match textual queries with relevant visual regions, reaching 89\% Top-1 retrieval accuracy.}
+\resumeItem{Built a QA system that returned grounded visual explanations with attention heatmaps for defect analysis.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Real-Time Edge Defect Detection} $|$ \emph{Python, PyTorch, ONNX}}{}
+\resumeItemListStart
+\resumeItem{Trained a compact vision model for defect detection and optimized it for edge deployment using ONNX export and quantization.}
+\resumeItem{Benchmarked latency, memory footprint, and accuracy across configurations to evaluate performance in constrained environments.}
+\resumeItem{Packaged the pipeline into a reproducible deployment workflow for real-time inspection use cases.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Data Pipeline for Retail Analytics} $|$ \emph{Python, SQL, Docker}}{}
+\resumeItemListStart
+\resumeItem{Built an end-to-end data pipeline for large structured datasets, including cleaning, transformation, validation, and loading.}
+\resumeItem{Designed reproducible preprocessing workflows and SQL-based aggregation logic to support reliable reporting.}
+\resumeItem{Containerized the pipeline to keep execution consistent across environments and simplify deployment.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Production AI Workflow Automation} $|$ \emph{Python, FastAPI, Docker}}{}
+\resumeItemListStart
+\resumeItem{Designed and shipped a multi-step AI workflow with tool use, retries, and structured outputs for internal automation.}
+\resumeItem{Built retrieval and classification logic over mixed data sources to support decision-making and knowledge access.}
+\resumeItem{Added tracing, latency tracking, and quality monitoring to improve observability and iteration.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Programming Languages}{: Python, C\#, TypeScript, SQL, C/C++, Java, R} \\
+    \textbf{AI \& ML Areas}{: Machine Learning, Deep Learning, Time-Series Anomaly Detection, Computer Vision, Natural Language Processing (NLP), Large Language Models (LLMs), Graph Neural Networks (GNNs), Statistical Analysis} \\
+    \textbf{GenAI \& LLM}{: LangChain, LlamaIndex, LangGraph, Langfuse, OpenAI GPT, Hugging Face, Prompt Engineering, Retrieval-Augmented Generation (RAG), AI Agents, ChromaDB, Vector Databases, MCP} \\
+    \textbf{ML/DL Frameworks}{: PyTorch, TensorFlow, Keras, scikit-learn, Pandas, NumPy, OpenCV, PyTorch Geometric (PyG), ONNX} \\
+    \textbf{Backend \& Web}{: .NET / ASP.NET Core, Entity Framework Core, REST APIs, SignalR, Angular, PostgreSQL, TimescaleDB, RabbitMQ, Temporal} \\
+    \textbf{MLOps, Cloud \& DevOps}{: Docker, Kubernetes, Helm, AWS (EKS, S3), GitHub Actions, CI/CD, Keycloak (OAuth2 / OIDC), FastAPI, Flask, Azure OpenAI, Git, Linux} \\
+    \textbf{AI-Assisted Engineering}{: Claude Code, AI coding agents, MCP, spec-driven and test-driven development} \\
+    \textbf{Spoken Languages}{: Italian (Native), Arabic (Native), English (C1)}
+  }}
+\end{itemize}
+
+\end{document}

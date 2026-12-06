@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+# 7h sweep, 2026-10-05 (third pass). 5-paragraph letters.
+ROLES = [
+{
+ 'folder': '07_Aira_MLEngineerEnergyOptimization_Stockholm_SE',
+ 'co_slug': 'Aira', 'role_slug': 'MLEngineerEnergyOptimization', 'lang': 'en',
+ 'jd_id': '4474276598',
+ 'roleline': 'Machine Learning Engineer - Energy Optimization',
+ 'toyota': ['features', 'gnn', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'rag', 'comm'],
+ 'projects': ['galileo', 'anomaly', 'edge', 'langgraph'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Machine Learning Engineer position in Aira's Energy Optimization team in Stockholm. Turning messy real-world signals from heat pumps, batteries and solar into decisions that save households money and emissions is the kind of applied ML I want to work on.",
+  r"For my MSc thesis at the European Space Agency I modelled five years of noisy time-series telemetry from 31 Galileo satellites. At ESA I also built anomaly detection on operational data and took it into live use with the operations teams, tuning thresholds against ground truth to raise precision from 94.3 to 98.1 percent and monitoring it after release. I deploy models behind FastAPI with Docker and work in Python daily.",
+  r"I can take forecasting models for heat demand, tariffs and generation from experiment to monitored production, with evaluation that reflects real customer outcomes rather than only offline error. That helps the team ship optimization changes with confidence and catch when a model stops behaving well across the fleet.",
+  r"I have not applied constrained optimization or control systems professionally, I have not worked with energy markets, and my cloud experience beyond Docker is limited.",
+  r"I completed my MSc in Artificial Intelligence at the University of Bologna in July 2026, 110/110 with honours. I am an Italian and therefore EU citizen and can work in Sweden without a permit. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': '08_Knowit_MLEngineer_Helsinki_FI',
+ 'co_slug': 'KnowitHelsinkiML', 'role_slug': 'MLEngineer', 'lang': 'en',
+ 'jd_id': '4473634767',
+ 'roleline': 'ML Engineer',
+ 'toyota': ['features', 'gnn', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'rag', 'comm'],
+ 'projects': ['anomaly', 'galileo', 'edge', 'gptneo'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the ML Engineer position in Knowit's Data \& Analytics crew in Helsinki. Industrial time-series, sensor and telemetry data, with anomaly detection and failure prediction for maintenance, is exactly what I have worked on.",
+  r"At the European Space Agency I built anomaly detection on operational telemetry, choosing features, thresholds and validation against ground truth, and raised precision from 94.3 to 98.1 percent. My MSc thesis modelled five years of telemetry from 31 Galileo satellites. At Toyota Motor Europe I engineered features from manufacturing geometry data. I serve models with FastAPI and Docker.",
+  r"For Knowit's industrial clients I can deliver the core of condition-monitoring cases: preparing telemetry, building and validating anomaly and failure models with metrics that match the maintenance decision, and setting up drift monitoring after deployment. That lets the crew take on more predictive maintenance projects.",
+  r"The role mentions a senior profile and I am early in my career. I have not applied Azure ML or AWS SageMaker professionally, and I do not speak Finnish.",
+  r"I completed my MSc in Artificial Intelligence at the University of Bologna in July 2026, 110/110 with honours. I am an Italian and therefore EU citizen and can work in Finland without a permit. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': '09_Gunvor_GraduateProgramQuantitativeAnalysis_Geneva_CH',
+ 'co_slug': 'Gunvor', 'role_slug': 'GraduateProgramQuantitativeAnalysis', 'lang': 'en',
+ 'jd_id': '4475542428',
+ 'roleline': 'Graduate Program - Quantitative Analysis',
+ 'toyota': ['features', 'gnn', 'cv', 'spotweld'],
+ 'esa': ['metrics', 'research', 'comm', 'rag'],
+ 'projects': ['galileo', 'anomaly', 'hpc_llm', 'langgraph'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for Gunvor's 18-month Quantitative Analysis Graduate Program in Geneva. Building forecasting and analytical models that traders actually use, across rotations in quantitative analysis, risk and research, is a strong way to start a quantitative career.",
+  r"For my MSc thesis at the European Space Agency I modelled five years of noisy time-series data from 31 Galileo satellites. At ESA I built anomaly detection on operational data and validated it carefully, raising precision from 94.3 to 98.1 percent, and presented results to non-specialist teams. I work in Python daily and use AI tools such as LLM agents in my analysis workflow, which I have built with LangGraph.",
+  r"I can contribute from the first rotation on time-series modelling, forecasting and the tooling around it: clean data pipelines, rigorous validation and clear explanations of what a model can and cannot tell a trader. That supports faster, better-founded commercial decisions.",
+  r"I have not worked professionally in commodity markets, trading or quantitative finance.",
+  r"I completed my MSc in Artificial Intelligence at the University of Bologna in July 2026, 110/110 with honours, and have less than 24 months of professional experience. I am an Italian and therefore EU citizen, can work in Switzerland without sponsorship, and am open to an international rotation. Thank you for your consideration.",
+ ],
+},
+]

@@ -1,0 +1,68 @@
+# -*- coding: utf-8 -*-
+# LinkedIn sweep, 2026-09-30 fifth pass (EU+CH, 7h window): Italy (01), Germany (02-03).
+ROLES = [
+{
+ 'folder': 'LinkedIn/01_KPMGItaly_JuniorConsultantDataEngineer_Turin_IT',
+ 'co_slug': 'KPMGItalyDETurin', 'role_slug': 'JuniorConsultantDataEngineer', 'lang': 'it',
+ 'jd_id': '4472334794',
+ 'roleline': 'Junior Consultant Data Engineer',
+ 'toyota': ['gnn', 'features', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'comm', 'rag'],
+ 'projects': ['hpc_llm', 'anomaly', 'gptneo', 'vlqa'],
+ 'salutation': IT_HI, 'signoff': IT_BYE,
+ 'letter': [
+  r"Mi candido per la posizione di Junior Consultant Data Engineer presso KPMG Italy a Torino. La progettazione, analisi e implementazione di fonti di dati, con focus su Data Visualization e Advanced Analytics, corrisponde al lavoro che gia svolgo.",
+  r"Alla European Space Agency ho costruito pipeline dati e sistemi di analisi su infrastrutture operative, portando la precision dal 94,3 al 98,1 percento, e ho presentato risultati tecnici con professionalita a stakeholder diversi. Ho solide basi in informatica, matematica e statistica dalla mia laurea magistrale.",
+  r"Non ho esperienza professionale in un ambiente di consulenza, avendo lavorato principalmente in contesti di ricerca applicata e industria.",
+  r"Ho una Laurea Magistrale in Artificial Intelligence all'Universita di Bologna con 110/110 e lode. Sono cittadino italiano e disponibile per la sede di Torino. Grazie per la considerazione.",
+ ],
+},
+{
+ 'folder': 'LinkedIn/02_Faurecia_DataDigitalAIFramesManufacturing_Wolfsburg_DE',
+ 'co_slug': 'Faurecia', 'role_slug': 'DataDigitalAIFramesManufacturing', 'lang': 'en',
+ 'jd_id': '4473934597',
+ 'roleline': 'Data, Digital & AI - Frames Advanced Manufacturing Engineering',
+ 'toyota': ['gnn', 'features', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'comm', 'rag'],
+ 'projects': ['hpc_llm', 'anomaly', 'gptneo', 'vlqa'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Data, Digital & AI position on Frames Advanced Manufacturing Engineering at Faurecia. Machine Learning and Artificial Intelligence fundamentals, data analytics, and Python programming applied to manufacturing data matches the work I already do.",
+  r"At Toyota Motor Europe I worked directly with automotive manufacturing geometry and sensor-derived data, building a computer vision pipeline on car components and researching graph neural network architectures for structural prediction. At the European Space Agency I built and evaluated AI systems on operational data, raising anomaly detection precision from 94.3 to 98.1 percent.",
+  r"I have not worked with metal welding or metal forming processes specifically, though my automotive manufacturing data experience at Toyota Motor Europe gives me a useful base for the domain.",
+  r"I hold an MSc in Artificial Intelligence from the University of Bologna, 110/110 with honours. I am an Italian and therefore EU citizen and can work in Germany without sponsorship. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': 'LinkedIn/03_CustomerAlliance_JuniorAIOperationsManager_Berlin_DE',
+ 'co_slug': 'CustomerAlliance', 'role_slug': 'JuniorAIOperationsManager', 'lang': 'en',
+ 'jd_id': '4472339450',
+ 'roleline': 'Junior AI Operations Manager',
+ 'toyota': ['gnn', 'features', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'comm', 'rag'],
+ 'projects': ['hpc_llm', 'anomaly', 'gptneo', 'vlqa'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Junior AI Operations Manager position at Customer Alliance in Berlin. Prototyping, building, and shipping AI workflows myself, using tools like Claude and ChatGPT rather than handing the work off, matches how I already work.",
+  r"At the European Space Agency I designed and deployed AI prototypes and live systems, including RAG-based workflows and agents, raising anomaly detection precision from 94.3 to 98.1 percent, and took an initiative from idea to a live, reliable system. I am comfortable owning AI automation end to end in production.",
+  r"I have not worked with HubSpot or GTM sales and marketing systems before, though my experience building and maintaining production AI workflows transfers directly.",
+  r"I hold an MSc in Artificial Intelligence from the University of Bologna, 110/110 with honours. I am an Italian and therefore EU citizen and can work in Germany without sponsorship. Thank you for your consideration.",
+ ],
+},
+{
+ 'folder': 'LinkedIn/04_UniCredit_TraineeCreditRiskModelling_Munich_DE',
+ 'co_slug': 'UniCreditTrainee', 'role_slug': 'TraineeCreditRiskModelling', 'lang': 'en',
+ 'jd_id': '4472340160',
+ 'roleline': 'Trainee, Credit Risk Modelling - UniCredit Graduate Program',
+ 'toyota': ['gnn', 'features', 'spotweld', 'cv'],
+ 'esa': ['metrics', 'research', 'comm', 'rag'],
+ 'projects': ['hpc_llm', 'anomaly', 'gptneo', 'vlqa'],
+ 'salutation': EN_HI, 'signoff': EN_BYE,
+ 'letter': [
+  r"I am applying for the Trainee position in Credit Risk Modelling at HypoVereinsbank, UniCredit, in Munich. Innovative modelling and digitalization approaches, with a detail-oriented working style, matches how I already work.",
+  r"At the European Space Agency I designed and evaluated statistical and machine learning models on operational data, raising anomaly detection precision from 94.3 to 98.1 percent and cutting false alarms by 22 percent, through rigorous validation and threshold selection. I have a strong statistical foundation from my Master's degree.",
+  r"I have not worked in banking or credit risk modelling before, though my statistical modelling and model validation experience transfers directly, and I am eager to build that domain expertise through the programme.",
+  r"I hold an MSc in Artificial Intelligence from the University of Bologna, 110/110 with honours. I am an Italian and therefore EU citizen and can work in Germany without sponsorship. Thank you for your consideration.",
+ ],
+},
+]
